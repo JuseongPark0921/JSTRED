@@ -1,0 +1,449 @@
+/run/initialize
+
+# io_group 1: 3 x 3 points at x=23.069000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig1_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 -8.000000 25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 -8.000000 33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 -8.000000 41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 0.000000 25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 0.000000 33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 0.000000 41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 8.000000 25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 8.000000 33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 8.000000 41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 2: 3 x 3 points at x=43.931000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig2_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 -8.000000 25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 -8.000000 33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 -8.000000 41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 0.000000 25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 0.000000 33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 0.000000 41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 8.000000 25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 8.000000 33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 8.000000 41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 3: 3 x 3 points at x=23.069000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig3_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 -8.000000 -41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 -8.000000 -33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 -8.000000 -25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 0.000000 -41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 0.000000 -33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 0.000000 -25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 8.000000 -41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 8.000000 -33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 23.069000 8.000000 -25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 4: 3 x 3 points at x=43.931000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig4_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 -8.000000 -41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 -8.000000 -33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 -8.000000 -25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 0.000000 -41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 0.000000 -33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 0.000000 -25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 8.000000 -41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 8.000000 -33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position 43.931000 8.000000 -25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 5: 3 x 3 points at x=-43.931000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig5_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 -8.000000 25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 -8.000000 33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 -8.000000 41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 0.000000 25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 0.000000 33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 0.000000 41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 8.000000 25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 8.000000 33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 8.000000 41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 6: 3 x 3 points at x=-23.069000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig6_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 -8.000000 25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 -8.000000 33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 -8.000000 41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 0.000000 25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 0.000000 33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 0.000000 41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 8.000000 25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 8.000000 33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 8.000000 41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 7: 3 x 3 points at x=-43.931000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig7_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 -8.000000 -41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 -8.000000 -33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 -8.000000 -25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 0.000000 -41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 0.000000 -33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 0.000000 -25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 8.000000 -41.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 8.000000 -33.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -43.931000 8.000000 -25.500000 cm
+/gun/direction 1.0 0.0 0.0
+/run/beamOn 1
+
+# io_group 8: 3 x 3 points at x=-23.069000 cm
+/analysis/setFileName pointgrid_5keV_run/run_ig8_pointgrid5keV
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 -8.000000 -41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 -8.000000 -33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 -8.000000 -25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 0.000000 -41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 0.000000 -33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 0.000000 -25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 8.000000 -41.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 8.000000 -33.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1
+
+/gun/particle e-
+/gun/energy 5.0 keV
+/gun/position -23.069000 8.000000 -25.500000 cm
+/gun/direction -1.0 0.0 0.0
+/run/beamOn 1

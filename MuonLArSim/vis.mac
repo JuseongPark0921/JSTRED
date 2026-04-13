@@ -1,0 +1,18 @@
+/run/initialize
+
+# 사용 가능한 드라이버 중 하나 선택
+/vis/open TSG_X11_GLES
+#/vis/open TSG_QT_GLES   # 이게 더 잘 뜨면 이걸로 써도 됨
+
+# 장면/geometry 그리기
+/vis/drawVolume
+/vis/scene/add/trajectories smooth
+/vis/scene/endOfEventAction accumulate
+
+# TSG 계열에선 viewer 옵션 몇 개가 없어서 일단 다 뺀다
+#/vis/viewer/setStyle wireframe
+#/vis/viewer/set/autoRefresh true
+#/vis/viewer/refresh
+
+/run/beamOn 1
+

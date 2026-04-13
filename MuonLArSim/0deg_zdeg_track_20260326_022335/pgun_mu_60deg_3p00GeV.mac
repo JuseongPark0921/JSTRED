@@ -1,0 +1,73 @@
+/run/initialize
+
+# io_group 1, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 6.069 0.0 33.5 cm
+/gun/direction -0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig1_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 2, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 60.931 0.0 33.5 cm
+/gun/direction 0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig2_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 3, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 6.069 0.0 -33.5 cm
+/gun/direction -0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig3_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 4, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 60.931 0.0 -33.5 cm
+/gun/direction 0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig4_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 5, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -60.931 0.0 33.5 cm
+/gun/direction -0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig5_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 6, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -6.069 0.0 33.5 cm
+/gun/direction 0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig6_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 7, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -60.931 0.0 -33.5 cm
+/gun/direction -0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig7_60deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 8, 60deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -6.069 0.0 -33.5 cm
+/gun/direction 0.8660254037844387 0.49999999999999994 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022335/run_ig8_60deg_mu_3p00GeV
+/run/beamOn 30

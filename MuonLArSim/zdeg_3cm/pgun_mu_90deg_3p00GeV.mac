@@ -1,0 +1,73 @@
+/run/initialize
+
+# io_group 1, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 6.069 0.0 33.5 cm
+/gun/direction -1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig1_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 2, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 60.931 0.0 33.5 cm
+/gun/direction 1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig2_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 3, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 6.069 0.0 -33.5 cm
+/gun/direction -1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig3_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 4, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 60.931 0.0 -33.5 cm
+/gun/direction 1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig4_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 5, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -60.931 0.0 33.5 cm
+/gun/direction -1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig5_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 6, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -6.069 0.0 33.5 cm
+/gun/direction 1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig6_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 7, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -60.931 0.0 -33.5 cm
+/gun/direction -1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig7_90deg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 8, 90deg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -6.069 0.0 -33.5 cm
+/gun/direction 1.0 0.0 0.0
+
+/analysis/setFileName zdeg_3cm/run_ig8_90deg_mu_3p00GeV
+/run/beamOn 30

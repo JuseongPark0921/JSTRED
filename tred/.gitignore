@@ -1,0 +1,16 @@
+.venv
+*~
+*.egg-info
+__pycache__
+*.pdf
+ltximg
+.ipynb_checkpoints
+cut
+data/
+*.npy
+*.png
+*pickle
+*npz
+**/*.hdf5
+**/*.h5
+**/*.log

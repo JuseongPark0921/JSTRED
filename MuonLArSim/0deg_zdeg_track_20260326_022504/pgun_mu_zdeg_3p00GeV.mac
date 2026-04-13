@@ -1,0 +1,73 @@
+/run/initialize
+
+# io_group 1, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 6.069 0.0 33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig1_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 2, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 60.931 0.0 33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig2_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 3, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 6.069 0.0 -33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig3_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 4, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position 60.931 0.0 -33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig4_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 5, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -60.931 0.0 33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig5_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 6, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -6.069 0.0 33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig6_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 7, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -60.931 0.0 -33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig7_zdeg_mu_3p00GeV
+/run/beamOn 30
+
+# io_group 8, zdeg toward anode
+/gun/particle mu-
+/gun/energy 3.0 GeV
+/gun/position -6.069 0.0 -33.5 cm
+/gun/direction 0.0 1.0 0.0
+
+/analysis/setFileName 0deg_zdeg_track_20260326_022504/run_ig8_zdeg_mu_3p00GeV
+/run/beamOn 30

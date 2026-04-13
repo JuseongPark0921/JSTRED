@@ -1,0 +1,22 @@
+#class tools::wcsv::ntuple
+#title Step data
+#separator 44
+#vector_separator 59
+#column int EventID
+#column int TrackID
+#column int StepID
+#column double x_start
+#column double y_start
+#column double z_start
+#column double t0_start
+#column double x_end
+#column double y_end
+#column double z_end
+#column double t0_end
+#column double Edep
+#column double KineticE
+#column double StepLength
+#column int PDG_ID
+#column int ParentID
+#column string ProcessName
+0,1,1,-43.931,16,49.5,0,-43.931,16,49.5,0,0.005,0,9.01141e-05,11,0,none

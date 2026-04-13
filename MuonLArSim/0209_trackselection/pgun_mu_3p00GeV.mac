@@ -1,0 +1,234 @@
+/run/initialize
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -29.943916661444135 60.21779825199199 -42.5597282030184 cm
+/gun/direction -0.010221802695399863 -0.21593436176633987 0.9763543752952714
+
+/analysis/setFileName 0209_trackselection/run_1537_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -46.72779961782497 20.694261239526902 12.318731025994271 cm
+/gun/direction -0.022698842926389313 -0.06863752539178318 0.9973834030290937
+
+/analysis/setFileName 0209_trackselection/run_2026_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -45.360179831047645 24.574593538484066 -54.56860356557128 cm
+/gun/direction -0.012501187990973594 -0.06034799238915098 0.99809911337172
+
+/analysis/setFileName 0209_trackselection/run_2028_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -38.571019365093605 52.57692659659587 -54.56629794336284 cm
+/gun/direction 0.023522972205391825 -0.22322786499664174 0.9744824216309217
+
+/analysis/setFileName 0209_trackselection/run_2308_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 46.12909245747296 15.84024635703771 7.803695854995741 cm
+/gun/direction 0.03220964443713335 -0.9499112552256541 0.3108555066278476
+
+/analysis/setFileName 0209_trackselection/run_3051_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -18.619499864804258 21.541436608720286 11.966302125821976 cm
+/gun/direction -0.006469962203209561 -0.034623861363775835 0.9993794713787906
+
+/analysis/setFileName 0209_trackselection/run_4305_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -17.566641800080667 24.056114918960024 -54.56771928531395 cm
+/gun/direction -0.009791409291013948 -0.03435177604829368 0.9993618382680138
+
+/analysis/setFileName 0209_trackselection/run_4307_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 53.39133077684977 -44.41153413011617 -60.21709854973142 cm
+/gun/direction 0.035504865012044015 -0.6676852534506231 0.7435965350141525
+
+/analysis/setFileName 0209_trackselection/run_4693_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -63.340089120989404 17.514014611966953 -47.60987209660039 cm
+/gun/direction 0.018720286799248205 0.9987627326494734 0.04607119200444696
+
+/analysis/setFileName 0209_trackselection/run_6268_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 50.10973521869192 -49.414504635026496 11.99502693170999 cm
+/gun/direction 0.00982800428578732 -0.10913785612302093 0.9939780373291098
+
+/analysis/setFileName 0209_trackselection/run_6331_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 49.82179434389534 -42.67249166800742 -54.59350474332272 cm
+/gun/direction 0.006893568664550608 -0.0996628211999807 0.9949973873239707
+
+/analysis/setFileName 0209_trackselection/run_6333_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 44.166260680506944 -40.163739930474954 11.985496471824273 cm
+/gun/direction -0.020291364278629476 -0.1341797360897349 0.990749241210207
+
+/analysis/setFileName 0209_trackselection/run_6851_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 46.45943544895378 -31.742338475359286 -55.01307432856257 cm
+/gun/direction -0.027864532295297555 -0.12366797279141528 0.9919323567389191
+
+/analysis/setFileName 0209_trackselection/run_6853_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 29.09214975382916 -23.34615290574312 -58.09358770284173 cm
+/gun/direction 0.043623964889095736 0.5745635300456462 0.8172965799688879
+
+/analysis/setFileName 0209_trackselection/run_6954_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 55.59663206695769 -49.4024711458984 -19.594270474360602 cm
+/gun/direction -0.04937326127781271 0.9739129681984878 0.22148546554030196
+
+/analysis/setFileName 0209_trackselection/run_7313_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 27.2402704795684 -29.880111662482733 11.975870149102711 cm
+/gun/direction 0.043066171127123236 -0.0074763186715331754 0.9990442480508913
+
+/analysis/setFileName 0209_trackselection/run_7462_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 24.76341651238305 -29.757695327993314 -55.0358674531388 cm
+/gun/direction 0.04270918735334663 -0.0024106214171043736 0.9990846381663568
+
+/analysis/setFileName 0209_trackselection/run_7464_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 44.2027288956971 14.057279390270399 11.996690388228988 cm
+/gun/direction 0.017438155372279548 -0.08538779812976814 0.9961951790024696
+
+/analysis/setFileName 0209_trackselection/run_8031_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 19.316299882172036 60.617643490514745 14.213935316058514 cm
+/gun/direction 0.042629996668946776 -0.05527608566757901 0.99756064363891
+
+/analysis/setFileName 0209_trackselection/run_8032_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 44.36678204144193 19.372356953213043 -55.06676591290997 cm
+/gun/direction -0.0003183419808633817 -0.07644070963841901 0.9970740777737421
+
+/analysis/setFileName 0209_trackselection/run_8033_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -29.755938774674355 -10.695849264212757 11.979930860120902 cm
+/gun/direction -0.007632733446287504 0.6671703179210311 0.7448661008968578
+
+/analysis/setFileName 0209_trackselection/run_8545_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 52.83390973894331 24.86606202957877 -54.24494193735944 cm
+/gun/direction 0.03567058609971414 0.4622290309652429 0.8860428501038962
+
+/analysis/setFileName 0209_trackselection/run_8903_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position 40.34849323195086 54.38236600548382 12.932703059152516 cm
+/gun/direction -0.033478295383593835 -0.6824084811752927 0.7302039910588266
+
+/analysis/setFileName 0209_trackselection/run_9041_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -52.34313431783152 -58.811477176012204 -27.94232500402463 cm
+/gun/direction 0.023251571556793638 0.2536394215309336 0.9670193422396435
+
+/analysis/setFileName 0209_trackselection/run_9118_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -50.79571657804488 34.11593458922977 11.980348250305465 cm
+/gun/direction -0.029876429653734778 -0.055047734821984634 0.9980366455406905
+
+/analysis/setFileName 0209_trackselection/run_9576_mu_3p00GeV
+/run/beamOn 30
+
+# Configure particle
+/gun/particle mu-
+/gun/energy 3 GeV
+/gun/position -48.93113779014034 37.567737592655675 -54.56214910446486 cm
+/gun/direction -0.02853770550586162 -0.0570980386151606 0.9979606271545798
+
+/analysis/setFileName 0209_trackselection/run_9578_mu_3p00GeV
+/run/beamOn 30
