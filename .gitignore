@@ -28,9 +28,6 @@ tred/JS/analysis/output/
 *.npz
 *.npy
 
-# Fold nested repo into this monorepo (optional; remove line to use submodule instead)
-tred/2x2_ql/.git/
-
 # Editor / OS
 .DS_Store
 *.swp
@@ -38,3 +35,10 @@ tred/2x2_ql/.git/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Geant4 / CMake — build locally; do not commit binaries
+MuonLArSim/CMakeFiles/
+MuonLArSim/CMakeCache.txt
+MuonLArSim/cmake_install.cmake
+MuonLArSim/Makefile
+MuonLArSim/MuonLArSim

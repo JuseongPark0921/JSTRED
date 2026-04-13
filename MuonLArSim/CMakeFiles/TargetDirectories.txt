@@ -1,3 +1,0 @@
-/home/icarus/NeutrinoLAB/tred/MuonLArSim/CMakeFiles/MuonLArSim.dir
-/home/icarus/NeutrinoLAB/tred/MuonLArSim/CMakeFiles/edit_cache.dir
-/home/icarus/NeutrinoLAB/tred/MuonLArSim/CMakeFiles/rebuild_cache.dir
